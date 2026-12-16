@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Harshada Patil 👋
 
-<!--
-**harshadapatil21082008-hub/harshadapatil21082008-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | BCA Graduate | Pursuing MCA | From Surat, Gujarat
 
-Here are some ideas to get you started:
+Welcome to my profile! I love turning raw data into clear insights and beautiful dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+I have completed Data Analysis Training from CodeYourself, where I learnt Python, SQL, Excel and Power BI.
+Currently, I am pursuing my MCA and building real projects to improve my practical skills.
+
+I am interested in Data Analysis, Data Visualization and Business Insights.
+
+### My Projects
+- Sales and Customer Analytics Dashboard - Power BI
+  Cleaned sales data and created interactive dashboard for sales, customers, RFM and churn analysis.
+
+- Myntra Dashboard - Excel
+  Created sales dashboard in Excel to analyse category, sales trend and customer behaviour.
+
+- SQL Project
+  Used SQL queries to analyse data and find business insights.
+
+### Tools I Know
+Python | SQL | Excel | Power BI | DAX | Power Query | Data Cleaning | Data Visualization
+
+### What I Am Looking For
+I am open to Data Analyst, MIS Executive and Fresher opportunities, internships and freelance projects where I can learn and grow.
+
+### Let's Connect
+Feel free to check my repositories and connect with me!
